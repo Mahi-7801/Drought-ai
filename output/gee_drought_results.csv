@@ -1,0 +1,6 @@
+mandal,name_te,district,lat,lon,crop,ndvi,soil_moisture,rainfall_mm,temperature_c,dsi_score,dsi_label,dsi_color,ml_drought_prob,is_anomaly,trend,forecast_trends,parcel_class,sentinel_ndvi,advisory_en,advisory_telugu
+Anantapur,అనంతపురం,Anantapur,14.68,77.6,groundnut,,,,,33.0,MILD DROUGHT,yellow,27.4,True,stable,"[34.5, 34.6, 34.7, 34.8, 34.9, 35.0, 35.1, 35.2, 35.3, 35.4]",WASTE_LAND,,Irrigate immediately 40mm,వెంటనే 40mm నీరు పెట్టండి
+Kurnool,కర్నూలు,Kurnool,15.83,78.04,cotton,,,,,33.0,MILD DROUGHT,yellow,27.4,True,stable,"[34.5, 34.6, 34.7, 34.8, 34.9, 35.0, 35.1, 35.2, 35.3, 35.4]",WASTE_LAND,,Emergency drip irrigation,అత్యవసర డ్రిప్ ఇరిగేషన్ చేయండి
+Prakasam,ప్రకాశం,Prakasam,15.33,79.57,red_gram,,,,,33.0,MILD DROUGHT,yellow,27.4,True,stable,"[34.5, 34.6, 34.7, 34.8, 34.9, 35.0, 35.1, 35.2, 35.3, 35.4]",WASTE_LAND,,Urgent 35mm irrigation,వెంటనే 35mm నీరు పెట్టండి
+Dhone,డోన్,Kurnool,15.39,77.87,groundnut,,,,,33.0,MILD DROUGHT,yellow,27.4,True,stable,"[34.5, 34.6, 34.7, 34.8, 34.9, 35.0, 35.1, 35.2, 35.3, 35.4]",WASTE_LAND,,Irrigate immediately 40mm,వెంటనే 40mm నీరు పెట్టండి
+Nandyal,నంద్యాల,Nandyal,15.47,78.48,paddy,,,,,33.0,MILD DROUGHT,yellow,27.4,True,stable,"[34.5, 34.6, 34.7, 34.8, 34.9, 35.0, 35.1, 35.2, 35.3, 35.4]",WASTE_LAND,,Flood irrigate to 5cm,5cm లోతు నీరు పెట్టండి

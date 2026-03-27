@@ -1,0 +1,14 @@
+To authorize access needed by Earth Engine, open the following URL in a web browser and follow the instructions. If the web browser does not start automatically, please manually browse the URL below.
+
+    https://code.earthengine.google.com/client-auth?scopes=https%3A//www.googleapis.com/auth/earthengine%20https%3A//www.googleapis.com/auth/cloud-platform%20https%3A//www.googleapis.com/auth/drive%20https%3A//www.googleapis.com/auth/devstorage.full_control&request_id=l7JtDileuufxUMD66dgPONF43TtWQgGTvHycnJyypKM&tc=vRIWMxGByYJc6okGGfPVhuyLZgxqwy4ti6Hm2OAwJ2Q&cc=cQDmwdUZaW00VloO5T1OGfbN55vxmAPNqo3kdohRniI
+
+The authorization workflow will generate a code, which you should paste in the box below.
+
+Enter verification code: 
+To authorize access needed by Earth Engine, open the following URL in a web browser and follow the instructions. If the web browser does not start automatically, please manually browse the URL below.
+
+    https://code.earthengine.google.com/client-auth?scopes=https%3A//www.googleapis.com/auth/earthengine%20https%3A//www.googleapis.com/auth/cloud-platform%20https%3A//www.googleapis.com/auth/drive%20https%3A//www.googleapis.com/auth/devstorage.full_control&request_id=pPc_FqhBH_anAw30BPNCqR8TdhEB23A-Q_mm0SgJE7M&tc=hOHKSAY7dvhk72ApX3bcuAJHMe6gUcuG37qZGzM2HW8&cc=PykfCB1kG5UlL7_TNlw3RfW8xP1tNW1ape7X07h_36I
+
+The authorization workflow will generate a code, which you should paste in the box below.
+Waiting for auth code in code.txt...
+

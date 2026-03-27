@@ -1,0 +1,78 @@
+AI‑Enabled Drought Forecasting & Crop Advisory System
+
+Theme: AI for Climate Resilience and Agricultural Risk Management
+
+
+Department: Agriculture Department, Government of Andhra Pradesh
+
+
+Challenge Teaser
+Generate 7–10 day drought probability forecasts at the mandal level and provide crop-specific advisories for irrigation timing, protective measures, and potential harvest advancements. Implement automated SMS/app alerts when drought probability exceeds predefined thresholds, with dashboards for officials to monitor forecasts, severity indices, and aggregated advisories.
+
+
+Challenge Overview
+Agricultural droughts in districts such as Anantapur, Kurnool, and Prakasam are influenced by climatic factors such as Indian Ocean Dipole (IOD), monsoon dynamics, and soil moisture depletion. Current drought declarations are often reactive, leading to inadequate preparation and response measures for farmers. A proactive approach to drought forecasting is essential to mitigate the impacts on crop yields and ensure food security.
+
+By predicting drought onset 7–10 days in advance and providing tailored, farm-scale advisories, the Agriculture Department can empower farmers to make informed decisions regarding irrigation, crop management, and protective measures.
+
+
+
+Expected Solution
+Participants are expected to design and develop an AI-powered drought forecasting and crop advisory system with the following components:
+
+AI-Driven Drought Forecasting: Use machine learning models trained on climatic indices (ENSO, IOD), IMD weather forecasts, soil moisture (SMAP), and satellite imagery (Sentinel, Planet) to generate 7–10 day drought probability forecasts at the mandal level.
+Develop a Drought Severity Index (DSI) monitoring system that generates 7–10 day drought severity forecasts at the mandal level. Based on the severity levels, provide crop-specific advisories on irrigation scheduling, protective agronomic practices, and possible early harvesting strategies.
+Integrate automated SMS/app alerts when the drought severity index crosses predefined thresholds and create monitoring dashboards for officials to track severity levels, risk zones, and consolidated advisories across mandals.
+Develop an AI-based composite index combining soil moisture, vegetation health, rainfall deficit, and temperature to assess drought severity and spatial variability.
+Crop-Specific Advisory Engine: Build an AI recommendation engine that tailors advisories for irrigation scheduling, protective measures, and harvest adjustments based on forecasted drought severity and crop type (paddy, groundnut, red gram, cotton).
+Automated Alerts & Communication: Implement SMS/app alerts in local languages triggered when drought probability exceeds thresholds, ensuring farmers receive timely, actionable guidance.
+Decision Support Dashboards: Provide dashboards for Agriculture Department officials to monitor drought forecasts, severity indices, and aggregated advisories for proactive planning.
+Ingest and process satellite, soil moisture, weather, and climatic index data.
+Deploy AI/ML models for drought probability forecasting and severity indexing.
+Provide dashboards for officials and advisories via RSKs & through SMS for farmers.
+Ensure mandal level forecasts with farm/village scale advisories.
+Integration with Existing Systems - Forecasts on APRTGS drought module
+The granularity of the data should be at the mandal level for forecasting, with advisories tailored to the farm or village scale.
+The focus crops include paddy, groundnut, red gram, and cotton, particularly in drought prone districts.
+The Planet 3m imagery advantage allows for differentiation of drought impacts between irrigated and rain-fed parcels within the same mandal, enabling targeted and effective advisories.
+
+Expected Outcomes
+
+This challenge aims to achieve:
+Timely and accurate drought forecasts that enable proactive measures by farmers.
+Improved understanding of drought severity and its potential impact on crops, based on drought forecast information
+Enhanced decision-making support for farmers through tailored advisories.
+
+Expected Impact
+Increased Forecast Accuracy: Achieve a hit rate of ≥ 60% for drought predictions, with a false alarm rate of ≤ 30% by comparing with drought history of recent years 2018 to 2024.
+Proactive Crop Management: Enable farmers to take timely actions to mitigate drought impacts, leading to improved crop resilience.
+Enhanced Communication: Provide farmers with clear and actionable advisories, improving their preparedness for drought conditions.
+
+Dataset Access
+Satellite Imagery: Sentinel-2 and Sentinel-1 data for monitoring vegetation health and soil moisture.
+Satellite Imagery: Planet 3m weekly imagery for detailed analysis of crop conditions.
+Soil Moisture Data: Downscale SMAP (Soil Moisture Active Passive) data or use any other dataset
+Weather Forecasts: IMD weather forecasts to correlate climatic conditions with drought predictions.
+Climatic Indices: ENSO (El Niño Southern Oscillation) and IOD indices to inform drought forecasting models.
+Historical Data: Historical drought declarations to validate and refine forecasting models.
+
+Proof of Concept (PoC)
+
+PoC Scope
+
+Indicate the scope of POC in terms of testing base (location, no. of users etc.) & duration
+Pilot in drought-prone districts such as Anantapur, Kurnool, or Prakasam, covering 5–7 mandals.
+Test the integrated system for AI-based drought forecasting, severity indexing, and crop-specific advisories.
+Duration: One cropping season (e.g., Kharif) to capture real drought onset and advisory effectiveness.
+Ground-truth validation through soil moisture sensors, farmer feedback, and departmental field surveys.
+
+PoC Success Criteria
+
+Achieve ≥60% hit rate for drought predictions with ≤30% false alarm rate, benchmarked against historical drought declarations (2018–2024).
+Generate mandal-level drought probability forecasts and farm/village-level advisories tailored to key crops (paddy, groundnut, red gram, cotton).
+Deliver automated alerts within 24 hours of forecasted drought probability exceeding thresholds.
+Scientific rigour of methodology
+Scalability of methodology
+Timeliness of deliverables
+Granularity of input variables used
+Innovativeness in the approach (replication of available techniques not encouraged)

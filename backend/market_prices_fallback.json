@@ -1,0 +1,76 @@
+{
+  "records": [
+    {
+      "commodity": "Groundnut",
+      "market": "Anantapur",
+      "state": "Andhra Pradesh",
+      "modal_price": "5500",
+      "min_price": "5200",
+      "max_price": "5800",
+      "arrival_date": "2026-03-11"
+    },
+    {
+      "commodity": "Arhar (Tur/Red Gram)(Whole)",
+      "market": "Kurnool",
+      "state": "Andhra Pradesh",
+      "modal_price": "7200",
+      "min_price": "6800",
+      "max_price": "7500",
+      "arrival_date": "2026-03-11"
+    },
+    {
+      "commodity": "Paddy",
+      "market": "Guntur",
+      "state": "Andhra Pradesh",
+      "modal_price": "2100",
+      "min_price": "1950",
+      "max_price": "2250",
+      "arrival_date": "2026-03-11"
+    },
+    {
+      "commodity": "Cotton",
+      "market": "Prakasam",
+      "state": "Andhra Pradesh",
+      "modal_price": "6800",
+      "min_price": "6500",
+      "max_price": "7100",
+      "arrival_date": "2026-03-11"
+    },
+    {
+      "commodity": "Chilli",
+      "market": "Kurnool",
+      "state": "Andhra Pradesh",
+      "modal_price": "8500",
+      "min_price": "8000",
+      "max_price": "9000",
+      "arrival_date": "2026-03-11"
+    },
+    {
+      "commodity": "Maize",
+      "market": "Anantapur",
+      "state": "Andhra Pradesh",
+      "modal_price": "1950",
+      "min_price": "1850",
+      "max_price": "2050",
+      "arrival_date": "2026-03-11"
+    },
+    {
+      "commodity": "Sunflower",
+      "market": "Kurnool",
+      "state": "Andhra Pradesh",
+      "modal_price": "4800",
+      "min_price": "4500",
+      "max_price": "5100",
+      "arrival_date": "2026-03-11"
+    },
+    {
+      "commodity": "Bengal Gram",
+      "market": "Anantapur",
+      "state": "Andhra Pradesh",
+      "modal_price": "5500",
+      "min_price": "5200",
+      "max_price": "5800",
+      "arrival_date": "2026-03-11"
+    }
+  ]
+}

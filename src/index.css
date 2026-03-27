@@ -1,0 +1,250 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Telugu:wght@400;500;600;700&family=Inter:ital,opsz,wght@0,14..32,300;0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;0,14..32,800;0,14..32,900;1,14..32,400&display=swap');
+@import url('https://unpkg.com/leaflet@1.9.4/dist/leaflet.css');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 220 20% 97%;
+    --foreground: 220 25% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 25% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 25% 10%;
+
+    --primary: 142 55% 32%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 35 85% 55%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 220 15% 93%;
+    --muted-foreground: 220 12% 48%;
+
+    --accent: 220 20% 94%;
+    --accent-foreground: 220 25% 10%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 15% 88%;
+    --input: 220 15% 88%;
+    --ring: 142 55% 32%;
+
+    --radius: 0.75rem;
+
+    /* Custom severity tokens */
+    --severity-low: 142 60% 40%;
+    --severity-moderate: 38 92% 50%;
+    --severity-severe: 24 95% 53%;
+    --severity-extreme: 0 84% 55%;
+
+    --sidebar-width: 260px;
+
+    --gradient-earth: linear-gradient(135deg, hsl(35 80% 52%), hsl(25 90% 48%));
+    --gradient-green: linear-gradient(135deg, hsl(142 55% 32%), hsl(152 55% 42%));
+    --gradient-sky: linear-gradient(135deg, hsl(210 80% 48%), hsl(220 75% 58%));
+    --gradient-hero: linear-gradient(135deg, hsl(160 55% 22%) 0%, hsl(200 65% 28%) 50%, hsl(220 60% 32%) 100%);
+
+    --shadow-sm: 0 1px 3px 0 hsl(220 25% 10% / 0.06), 0 1px 2px -1px hsl(220 25% 10% / 0.06);
+    --shadow-card: 0 4px 16px -4px hsl(220 25% 10% / 0.08), 0 2px 6px -2px hsl(220 25% 10% / 0.04);
+    --shadow-elevated: 0 20px 40px -12px hsl(220 25% 10% / 0.14), 0 8px 16px -8px hsl(220 25% 10% / 0.08);
+    --shadow-glow-green: 0 0 30px hsl(142 55% 32% / 0.25);
+    --shadow-glow-amber: 0 0 30px hsl(38 92% 50% / 0.25);
+  }
+
+  .dark {
+    --background: 222 32% 9%;
+    --foreground: 210 20% 94%;
+
+    --card: 222 30% 12%;
+    --card-foreground: 210 20% 94%;
+
+    --popover: 222 30% 12%;
+    --popover-foreground: 210 20% 94%;
+
+    --primary: 142 60% 42%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 38 85% 56%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 222 25% 18%;
+    --muted-foreground: 215 15% 58%;
+
+    --accent: 222 25% 18%;
+    --accent-foreground: 210 20% 94%;
+
+    --destructive: 0 72% 56%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 222 22% 20%;
+    --input: 222 22% 18%;
+    --ring: 142 60% 42%;
+
+    --severity-low: 142 60% 48%;
+    --severity-moderate: 38 92% 58%;
+    --severity-severe: 24 95% 60%;
+    --severity-extreme: 0 84% 62%;
+
+    --shadow-card: 0 4px 16px -4px hsl(0 0% 0% / 0.3), 0 2px 6px -2px hsl(0 0% 0% / 0.2);
+    --shadow-elevated: 0 20px 40px -12px hsl(0 0% 0% / 0.5), 0 8px 16px -8px hsl(0 0% 0% / 0.3);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', 'Noto Sans Telugu', system-ui, sans-serif;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    letter-spacing: -0.02em;
+  }
+}
+
+@layer utilities {
+  /* Telugu font */
+  .telugu {
+    font-family: 'Noto Sans Telugu', sans-serif;
+    letter-spacing: 0;
+  }
+
+  /* Severity colors */
+  .text-severity-low { color: hsl(var(--severity-low)); }
+  .text-severity-moderate { color: hsl(var(--severity-moderate)); }
+  .text-severity-severe { color: hsl(var(--severity-severe)); }
+  .text-severity-extreme { color: hsl(var(--severity-extreme)); }
+
+  .bg-severity-low { background-color: hsl(var(--severity-low)); }
+  .bg-severity-moderate { background-color: hsl(var(--severity-moderate)); }
+  .bg-severity-severe { background-color: hsl(var(--severity-severe)); }
+  .bg-severity-extreme { background-color: hsl(var(--severity-extreme)); }
+  
+  .border-severity-low { border-color: hsl(var(--severity-low)); }
+  .border-severity-moderate { border-color: hsl(var(--severity-moderate)); }
+  .border-severity-severe { border-color: hsl(var(--severity-severe)); }
+  .border-severity-extreme { border-color: hsl(var(--severity-extreme)); }
+
+  /* Gradients */
+  .bg-gradient-earth { background: var(--gradient-earth); }
+  .bg-gradient-green { background: var(--gradient-green); }
+  .bg-gradient-sky { background: var(--gradient-sky); }
+  .bg-gradient-hero { background: var(--gradient-hero); }
+
+  /* Shadows */
+  .shadow-card { box-shadow: var(--shadow-card); }
+  .shadow-elevated { box-shadow: var(--shadow-elevated); }
+  .shadow-glow-green { box-shadow: var(--shadow-glow-green); }
+  .shadow-glow-amber { box-shadow: var(--shadow-glow-amber); }
+
+  /* Glass effect */
+  .glass {
+    background: hsl(var(--card) / 0.7);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid hsl(var(--border) / 0.5);
+  }
+  .glass-dark {
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  /* Animated gradient text */
+  .text-gradient-green {
+    background: linear-gradient(135deg, hsl(142 55% 38%), hsl(170 60% 45%));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .text-gradient-amber {
+    background: linear-gradient(135deg, hsl(38 95% 52%), hsl(25 90% 55%));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* Smooth scrollbar */
+  .scroll-smooth {
+    scroll-behavior: smooth;
+  }
+
+  /* Animated pulse ring */
+  .ring-pulse {
+    animation: ring-pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+  @keyframes ring-pulse {
+    0%, 100% { box-shadow: 0 0 0 0 hsl(var(--severity-extreme) / 0.4); }
+    50% { box-shadow: 0 0 0 8px hsl(var(--severity-extreme) / 0); }
+  }
+
+  /* Sidebar transition */
+  .sidebar-transition {
+    transition: width 0.25s cubic-bezier(0.4, 0, 0.2, 1),
+                transform 0.25s cubic-bezier(0.4, 0, 0.2, 1),
+                opacity 0.2s ease;
+  }
+
+  /* Card hover animation */
+  .card-hover {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .card-hover:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-elevated);
+  }
+
+  /* Number badge */
+  .stat-badge {
+    @apply inline-flex items-center justify-center rounded-full text-xs font-bold px-2 py-0.5;
+  }
+
+  /* Floating label animation */
+  .input-label-float {
+    transition: all 0.15s ease;
+  }
+
+  /* Severity DSI bar fill animation */
+  .dsi-bar-fill {
+    transition: width 1s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  /* Marquee Animation */
+  .animate-marquee {
+    animation: marquee 40s linear infinite;
+    display: flex;
+    width: max-content;
+  }
+  @keyframes marquee {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+  }
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--border));
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--muted-foreground) / 0.5);
+}
